@@ -1,0 +1,112 @@
+* {
+    box-sizing: border-box;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    text-transform: uppercase;
+    
+}
+
+body {
+    margin: 0;
+    text-align: center;
+    padding: 20px;
+    background-image: url("assets/background.jpg");
+    background-repeat: no-repeat;
+}
+
+button {
+    cursor: pointer;
+}
+
+h1 {
+    font-size: 50px;
+    color: #fff;
+    text-shadow: -2px -2px 0px #000, 2px 2px 0px #000, 0px 2px 0px #000, 2px 0px 0px #000, -2px 2px 0px #000, 2px -2px 0px #000, 0px 0px 3px #000;
+    margin-bottom: 20px;
+}
+
+h2 {
+    font-size: 28px;
+    color: #fff;
+    text-shadow: -1px -1px 0 #000, 1px -1px 0 #000, -1px 1px 0 #000, 1px 1px 0 #000, 1px 1px 2px #000;
+    margin-bottom: 15px;
+}
+
+p {
+    color: #fff;
+    font-size: 20px;
+    font-weight: bold;
+    text-shadow: -1px -1px 0 #000, 1px -1px 0 #000, -1px 1px 0 #000, 1px 1px 0 #000, 1px 1px 2px #000;
+    margin-bottom: 15px;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+    margin: 20px 0;
+}
+
+li {
+    margin: 10px 0;
+}
+
+button {
+  display: inline-block;
+  min-width: 220px;
+  min-height: 60px;
+  margin: 10px auto;
+  background-color: #0385ff;
+  border: none;
+  border-radius: 17px;
+  box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+  font-size: 20px;
+  font-weight: bold;
+  color: #ffffff;
+  text-shadow: 1px 1px 2px #000;
+  cursor: pointer;
+  transition: transform 0.2s, background-color 0.2s;
+}
+
+button:hover {
+  transform: translateY(-2px);
+  background-color: #2d9aff;
+}
+
+button:active {
+  transform: translateY(2px);
+  background-color: #008ddf;
+}
+
+input[type="text"] {
+  display: block;
+  width: 300px;
+  height: 45px;
+  margin: 20px auto;
+  padding: 10px;
+  border-radius: 10px;
+  border: 2px solid #fff;
+  background-color: rgba(0,0,0,0.4);
+  color: #fff;
+  font-size: 18px;
+  text-align: center;
+}
+
+input::placeholder {
+  color: #444444;
+}
+
+div {
+  margin: 20px auto;
+  padding: 20px;
+  max-width: 700px;
+  border-radius: 10px;
+  background-color: #222222;
+  box-shadow: none;
+}
+
+.top10 li {
+  margin: 8px 0;
+  padding: 8px;
+  color: #fff;
+  font-weight: bold;
+  text-shadow: -1px -1px 0 #000, 1px -1px 0 #000, -1px 1px 0 #000, 1px 1px 0 #000;
+}
